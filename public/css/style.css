@@ -1,0 +1,52 @@
+body {
+    background-color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+}
+
+.animate-slide-in {
+    animation: slide-in 0.35s ease-out;
+}
+
+.animate-fade-out {
+    animation: fade-out 0.2s ease-in forwards;
+}
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-out {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+}
+
+#matriz-wrapper::-webkit-scrollbar {
+    height: 12px;
+}
+
+#matriz-wrapper::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 999px;
+}
+
+#matriz-wrapper::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #1E3A8A, #0EA5E9);
+    border-radius: 999px;
+}
+
+#matriz-wrapper::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #0f235c, #0284c7);
+}
